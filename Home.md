@@ -1,1 +1,3 @@
-Welcome to the SoftwareEngineering wiki!
+# Добро пожаловать в проект "Software Engineering"
+В данном проекте будут выполнены практики по предмету **"Программная инженерия"**
+
